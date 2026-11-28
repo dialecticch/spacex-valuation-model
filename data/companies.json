@@ -1,0 +1,17 @@
+{
+  "default": "spacex",
+  "note": "SpaceX is the live company. A later company (Tesla) is a new object in this list plus an engine that exposes valueAll, valueCustom, clone and YEARS. Do not add it until that engine exists. The page ignores entries whose status is not live.",
+  "companies": [
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "ticker": "SPCX",
+      "status": "live",
+      "baseline": "data/spacex/baseline.json",
+      "news": "data/spacex/news.json",
+      "playlist": "data/spacex/playlist.json",
+      "inputs": "data/physical-inputs/inputs.csv",
+      "segmentAssumptions": "data/spacex/segment-assumptions.json"
+    }
+  ]
+}

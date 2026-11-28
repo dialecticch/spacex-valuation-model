@@ -1,0 +1,101 @@
+{
+  "note": "Append-only feed for the situation room. The daily sweep updates this file. The page does not scrape X. Schema: date, headline, source, url, areas, credibility. areas use the model ids: starlink, launch, compute, orbital, capex, shares, cursor, xcom, xmoney, starshield.",
+  "items": [
+    {
+      "date": "2026-11-25",
+      "headline": "FCC authorises a 1,000,000-satellite Starmind constellation",
+      "source": "CNBC / NBC News / Reuters",
+      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+      "areas": ["orbital"],
+      "credibility": "high"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "SpaceX to invest in Trump Accounts; new-share range cited at 0–70 million",
+      "source": "SpaceX IR",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/",
+      "areas": ["shares"],
+      "credibility": "high"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Report: Blackwell spot rental cut to $10–12 an hour as Anthropic weighs an H200 renewal",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/spacex-reportedly-slashes-blackwell-gpu-spot-rental-prices-to-10-12-hour-as-anthropic-dithers-on-renewing-its-compute-contract-for-50000-h200s/",
+      "areas": ["compute"],
+      "credibility": "low"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "ARK's Brett Winton publishes an orbital-versus-terrestrial compute cost curve",
+      "source": "Brett Winton (ARK Invest) on X",
+      "url": "https://x.com/wintonARK/status/2125354603579650198",
+      "areas": ["orbital", "compute"],
+      "credibility": "med"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "McDowell: 11,195 Starlink satellites in orbit",
+      "source": "Jonathan McDowell, Starlink statistics",
+      "url": "https://planet4589.org/space/con/star/stats.html",
+      "areas": ["starlink"],
+      "credibility": "high"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "Falcon 9 at 123 launches year to date",
+      "source": "The Space Road (Launch Library 2)",
+      "url": "https://thespaceroad.com/launches/2026/spacex/",
+      "areas": ["launch"],
+      "credibility": "med"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "Saturn Funding Trust prices a $32.08 billion three-part secured note",
+      "source": "Bloomberg via The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/826632",
+      "areas": ["capex"],
+      "credibility": "high"
+    },
+    {
+      "date": "2026-11-18",
+      "headline": "Musk: compute is being added at about 0.5 GW a month",
+      "source": "Singju Post transcript (TomorrowX)",
+      "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+      "areas": ["compute"],
+      "credibility": "med"
+    },
+    {
+      "date": "2026-11-13",
+      "headline": "Five Starship launches in 2026; Flight 16 listed NET 10 December",
+      "source": "Wikipedia, List of Starship launches",
+      "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches",
+      "areas": ["launch"],
+      "credibility": "med"
+    },
+    {
+      "date": "2026-11-06",
+      "headline": "Musk, at Baron Capital, puts build cost near $35 billion per gigawatt",
+      "source": "Baron Capital",
+      "url": "https://www.youtube.com/watch?v=ir-DFO_5yPw",
+      "areas": ["compute", "capex"],
+      "credibility": "med"
+    },
+    {
+      "date": "2026-10-26",
+      "headline": "SpaceX closes a $40 billion debt deal for AI chips",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/26/spacex-closes-40-billion-debt-deal-for-ai-chips-elon-musk-.html",
+      "areas": ["capex", "compute"],
+      "credibility": "high"
+    },
+    {
+      "date": "2026-10-20",
+      "headline": "Q3: revenue $14.6 billion, 1.7 GW installed, 13.6 million consumer Starlink subscribers, ARPU $69",
+      "source": "SpaceX Q3-26 results, SEC 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+      "areas": ["starlink", "compute", "launch", "capex"],
+      "credibility": "high"
+    }
+  ]
+}

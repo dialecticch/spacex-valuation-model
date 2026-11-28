@@ -1,0 +1,11 @@
+{
+  "basis": "assumption",
+  "note": "SpaceX does not disclose enterprise, government, maritime or aviation subscriber counts (enterprise_subscribers is blank in the physical-inputs dataset). The shares below only split modeled enterprise and government revenue in the donut. Fair value keeps the v11 enterprise-revenue path until you set both users and an ARPU for a segment. There is no disclosed ARPU for those segments; if you drag one, the page adopts the consumer ARPU of $69 as a labeled assumption and says so.",
+  "shares": {
+    "business": 0.25,
+    "government": 0.25,
+    "maritime": 0.25,
+    "aviation": 0.25
+  },
+  "shareBasis": "assumption — equal split, not a reported mix"
+}

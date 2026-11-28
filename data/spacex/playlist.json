@@ -1,0 +1,78 @@
+{
+  "note": "Curated panel. Edit items here; the page does not search YouTube. Priority when you open the room: a live launch, then SpaceX videos, then analysts, explainers, podcasts. Set live to true and give a youtube_id while a launch is streaming — that item takes the player. Categories: live, spacex, analyst, explainer, podcast.",
+  "items": [
+    {
+      "id": "launch-live",
+      "title": "SpaceX launch livestream",
+      "source": "SpaceX",
+      "category": "live",
+      "live": false,
+      "youtube_id": "",
+      "url": "https://www.youtube.com/@SpaceX/live",
+      "note": "Leave live false until a webcast is up. Paste the premiere or live video id into youtube_id and set live true. The empty id is intentional, not a broken embed."
+    },
+    {
+      "id": "starship-flight-5",
+      "title": "Starship's Fifth Flight Test",
+      "source": "SpaceX",
+      "category": "spacex",
+      "live": false,
+      "youtube_id": "hI9HQfCAw64",
+      "url": "https://www.youtube.com/watch?v=hI9HQfCAw64"
+    },
+    {
+      "id": "falcon-heavy",
+      "title": "Falcon Heavy Test Flight",
+      "source": "SpaceX",
+      "category": "spacex",
+      "live": false,
+      "youtube_id": "wbSwFU6tY1c",
+      "url": "https://www.youtube.com/watch?v=wbSwFU6tY1c"
+    },
+    {
+      "id": "sn15",
+      "title": "Starship high-altitude flight, SN15",
+      "source": "SpaceX",
+      "category": "spacex",
+      "live": false,
+      "youtube_id": "z9eoubnO-pE",
+      "url": "https://www.youtube.com/watch?v=z9eoubnO-pE"
+    },
+    {
+      "id": "ark-brainstorm",
+      "title": "Starship reached orbit. The $1B-revenue-per-launch math",
+      "source": "ARK Invest — The Brainstorm, with Brett Winton",
+      "category": "analyst",
+      "live": false,
+      "youtube_id": "sOvVYlH9Rgs",
+      "url": "https://www.youtube.com/watch?v=sOvVYlH9Rgs"
+    },
+    {
+      "id": "baron-fireside",
+      "title": "Musk in conversation at Baron Capital",
+      "source": "Baron Capital",
+      "category": "analyst",
+      "live": false,
+      "youtube_id": "ir-DFO_5yPw",
+      "url": "https://www.youtube.com/watch?v=ir-DFO_5yPw"
+    },
+    {
+      "id": "ai-master-plan",
+      "title": "SpaceX's AI master plan",
+      "source": "YouTube explainer citing ARK research",
+      "category": "explainer",
+      "live": false,
+      "youtube_id": "4CX9304WooA",
+      "url": "https://www.youtube.com/watch?v=4CX9304WooA"
+    },
+    {
+      "id": "ark-podcast",
+      "title": "ARK on orbital compute and the next Starship test",
+      "source": "ARK Invest",
+      "category": "podcast",
+      "live": false,
+      "youtube_id": "nPgoHZpWLPY",
+      "url": "https://www.youtube.com/watch?v=nPgoHZpWLPY"
+    }
+  ]
+}
