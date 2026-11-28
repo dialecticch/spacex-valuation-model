@@ -1,0 +1,70 @@
+business_unit,metric,period,bear,base,bull,unit,v11_type,sheet_tab,sheet_line,note
+Starlink,satellites_in_orbit_total,*,11150,11150,11150,sats,Warehouse,Combined Starlink UPDATED,Starlink constellation in orbit at 30-Sep-26 (pre-V3),"NOT LIKE-FOR-LIKE: McDowell GCAT 11,152 in orbit (14 Oct). Same in all cases."
+Starlink,satellites_launched_dtc,*,674,674,674,sats,Warehouse,Combined Starlink UPDATED,Starlink growth flights per M direct-to-cell net adds,674 V2 Mini DTC satellites (McDowell Oct-26).
+Starlink,v3_satellites_per_starship_flight,2026,26,26,26,sats/flight,Analyst,Combined Starlink UPDATED,V3 satellites per Starlink Starship,"Flight 14: 26. Base 40 (2027), 50 (2028), 60 (2029+)."
+Starlink,starship_downlink_vs_falcon9,,10,10,10,x,Ryan assumption,Combined Starlink UPDATED,V3 deployment: 1 Starship = x Falcon 9,RYAN ASSUMPTION 10x (Maguire 20x).
+Starlink,falcon9_starlink_launches_ytd,2026,87,87,87,launches,Ryan assumption,Launch_Services-UPDATED,Falcon 9 Starlink launches,FY26 total (YTD actual to 24 Nov is a partial year). 2027: 12.
+Starlink,consumer_net_adds,Q4-26,1.6,1.6,1.8,M,Dialectic assumption,Combined Starlink UPDATED,Starlink consumer broadband net adds,"2026 column = Q4-26 flow: Q3 pace. Base 8.0M in 2027, 10.0M 2028."
+Starlink,consumer_subscribers,Q3-26,13.6,13.6,13.6,M,Filed,Combined Starlink UPDATED,Q3 starting point,13.6M at 30 Sep (8-K).
+Starlink,consumer_subscribers,YE26,15.2,15.2,15.4,M,Dialectic assumption,Combined Starlink UPDATED,Starlink consumer subscribers year-end (derived),"Derived: 13.6M + Q4 net adds. Model ""Consumer broadband subscribers, year-end"" 2026 = 15.2 (base)."
+Starlink,consumer_arpu,Q3-26,69,69,69,$/month,Filed,Combined Starlink UPDATED,Consumer ARPU,Q3 actual held flat nominal in all cases and years.
+Starlink,connectivity_adj_ebitda_margin,Q3-26,0.667,0.667,0.667,%,Ryan assumption,Combined Starlink UPDATED,Connectivity adj. EBITDA margin,RYAN INPUT (v7): Q3 actual 66.7% held 2027+. FY26 column shows 60.5% base.
+Starlink,aircraft_equipped,Q3-26,3800,3800,3800,aircraft,Company,Combined Starlink UPDATED,Enterprise & gov growth note,"Physical anchor in the enterprise growth note: 12,000 contracted vs 3,800 equipped."
+Starlink,aircraft_contracted,Q3-26,12000,12000,12000,aircraft,Company,Combined Starlink UPDATED,Enterprise & gov growth note,
+Starlink,dtc_monthly_users,Q3-26,22,22,22,M,Warehouse,Combined Starlink UPDATED,Starlink growth flights per M direct-to-cell net adds,674 DTC sats serve ~22M MNO users (Q3).
+Starlink,spectrum_echostar_cash_2027,2027,,8.5,,$B,Warehouse,Combined Starlink UPDATED,Spectrum payments,EchoStar up to $8.5B in 2027 (W-006). Grain ~$8B unconfirmed and excluded.
+Starlink,starlink_mobile_direct_subscribers,YE28,7.5,15.0,22.0,M,Analyst,Combined Starlink UPDATED,"Starlink Mobile direct subscribers, year-end","Service on Mobile V2 + new spectrum ""early 2028"". Base 35M 2029, 55M 2030. No tracked input yet."
+Launch,customer_launches_fy_est,2026,48,48,48,launches,Ryan assumption,Launch_Services-UPDATED,Falcon 9 customer missions,"FY26 ~48 (12/qtr). 2027 48, 2028 24, 2029 0."
+Launch,starship_launches_ytd,2026,5,5,5,launches,Ryan assumption,Launch_Services-UPDATED,Starship flights,FY26 = 5. 2027: 65 / 65 / 75; 2028: 210 / 210 / 240.
+Launch,starship_cadence_target,2027,65,65,75,flights/yr,Ryan assumption,Launch_Services-UPDATED,Starship flights,"NOT LIKE-FOR-LIKE: Annual count (v11 changelog); guidance is a weekly rate, so not directly comparable."
+Launch,starbase_tx_launch_capacity_permitted,2026,25,25,25,launches/yr,Filed,Launch_Services-UPDATED,Site capacity - Starbase TX,Permitted today 25/yr.
+Launch,starbase_tx_launch_capacity_proposed,Phase 1,100,100,100,launches/yr,Filed,Launch_Services-UPDATED,Site capacity - Starbase TX,"v11 uses 100/yr from 2027, i.e. assumes Phase 1 approval."
+Launch,starbase_tx_launch_capacity_proposed,Phase 2,456,456,456,launches/yr,Filed,Launch_Services-UPDATED,Site capacity - Starbase TX,"v11 reaches 456/yr by 2030, i.e. assumes Phase 2 approval."
+Launch,lc39a_launch_capacity_permitted,2027,44,44,44,launches/yr,Filed,Launch_Services-UPDATED,Site capacity - KSC LC-39A,From 2027.
+Launch,slc37_launch_capacity_permitted,2028,76,76,76,launches/yr,Filed,Launch_Services-UPDATED,Site capacity - CCSFS SLC-37,From 2028; needs FAA SEIS + DAF ROD revision.
+Launch,falcon9_avg_mass_per_launch,Q3-26,13.6,13.6,13.6,tonnes,Filed,Launch_Services-UPDATED,Falcon 9 avg mass per launch,
+Terrestrial compute (Colossus/Saturn),installed_compute_gw,Q3-26,1.7,1.7,1.7,GW,Filed,Colossus_DC- UPDATED,Installed compute 30-Sep-26,
+Terrestrial compute (Colossus/Saturn),installed_compute_gw,YE26,2.5,2.75,3.0,GW,Dialectic assumption,Colossus_DC- UPDATED,"Installed compute, year-end",v11: YE26 2.5/2.75/3.0.
+Terrestrial compute (Colossus/Saturn),installed_compute_gw,YE27,6.0,8.0,11.0,GW,Ryan assumption,Colossus_DC- UPDATED,"Installed compute, year-end","v11 (6 Nov, Ryan): YE27 bear 6 / base 8 / bull 11 (was 10/13/16). Cut reflects permitting + execution."
+Terrestrial compute (Colossus/Saturn),gw_added_in_year,2027,3.5,5.25,8.0,GW,Calc,Colossus_DC- UPDATED,GW added in period,Base 2.75 -> 8.0.
+Terrestrial compute (Colossus/Saturn),gw_added_per_month,Nov-26,0.267,0.35,0.433,GW/month,Calc,Colossus_DC- UPDATED,GW added in period (Q4-26 / 3),Derived: Q4-26 GW added (0.8/1.05/1.3) / 3.
+Terrestrial compute (Colossus/Saturn),gw_added_per_month,YE27,0.167,0.5,0.833,GW/month,Calc,Colossus_DC- UPDATED,Quarter-end GW 2027,"Derived: Q4-27 adds (bear 0.5, base 1.5, bull 2.5 GW) / 3."
+Terrestrial compute (Colossus/Saturn),avg_installed_compute_gw,2027,4.8125,5.4688,6.625,GW,Calc,Colossus_DC- UPDATED,Average installed compute in period,
+Terrestrial compute (Colossus/Saturn),avg_installed_compute_gw,2028,8.0,10.0,12.5,GW,Calc,Colossus_DC- UPDATED,Average installed compute in period,
+Terrestrial compute (Colossus/Saturn),external_rent_per_gw_yr,Q3-26,33.0,36.0,38.0,$B/GW-yr,Filed,Colossus_DC- UPDATED,External rent Q4-26 (book average),NOT LIKE-FOR-LIKE: v11 Q4-26 book average used as comparator for Q3 implied rent; Dec step-ups (Anthropic $3.1B/mo) come after.
+Terrestrial compute (Colossus/Saturn),external_rent_per_gw_yr,new-contracts,60.0,60.0,60.0,$B/GW-yr,Ryan assumption,Colossus_DC- UPDATED,External rent 2027 (new-build vintage),RYAN: $60B/GW/yr 2027 vintage (Q1-27 ramp from $42B). Then base +7%/yr 2028-30.
+Terrestrial compute (Colossus/Saturn),external_rent_per_gw_yr,spot,60.0,60.0,60.0,$B/GW-yr,Ryan assumption,Colossus_DC- UPDATED,External rent 2027 (new-build vintage),
+Terrestrial compute (Colossus/Saturn),revenue_per_avg_gw_yr,Q3-26,21.0,23.85,24.95,$B/GW-yr,Calc,Colossus_DC- UPDATED,Blended SI revenue per average GW-yr,NOT LIKE-FOR-LIKE: v11 value is the Q4-26 blend (2026 column = Q4-26 flows).
+Terrestrial compute (Colossus/Saturn),external_contracted_run_rate,Dec-26,36.3,45.54,50.16,$B/yr,Calc,Colossus_DC- UPDATED,SI revenue - external compute rent (Q4-26 x4),Derived: Q4-26 external rent (9.075/11.385/12.54 $B) x 4.
+Terrestrial compute (Colossus/Saturn),external_rented_share,Q3-26,0.5,0.55,0.55,%,Company,Colossus_DC- UPDATED,External (rented) share of compute,2026: 0.50/0.55/0.55; 2027 58/62/63%.
+Terrestrial compute (Colossus/Saturn),capex_per_gw_blended,thru Q2-26,46.0,36.0,32.6,$B/GW,Ryan assumption,Colossus_DC- UPDATED,Build cost per new GW,2026: bear 46 / base 36 / bull 32.6; 2027 base 40.
+Terrestrial compute (Colossus/Saturn),capex_per_gw_blended,latest build,46.0,36.0,32.6,$B/GW,Ryan assumption,Colossus_DC- UPDATED,Build cost per new GW,
+Terrestrial compute (Colossus/Saturn),capex_per_gw_blended,mgmt,46.0,36.0,32.6,$B/GW,Ryan assumption,Colossus_DC- UPDATED,Build cost per new GW,
+Terrestrial compute (Colossus/Saturn),capex_per_gw_added_q3,Q3-26,46.0,36.0,32.6,$B/GW,Ryan assumption,Colossus_DC- UPDATED,Build cost per new GW,
+Terrestrial compute (Colossus/Saturn),internal_monetisation_per_gw_yr,Q4-26,9.0,9.0,9.0,$B/GW-yr,Filed,Colossus_DC- UPDATED,Internal-use monetisation (Cursor inflection path),Q3 actual ~$9B/GW-yr; rises to $13B in 2027 (base). No tracked input yet.
+Orbital data centres (Starmind),odc_gw_scale_year,2029,2030,2030,2030,year,Ryan assumption,Orbital_DCs,ODC first year online,RYAN ASSUMPTION: ODCs online 2030 (all cases); ODC GW YE2030 base 0.44.
+Orbital data centres (Starmind),fcc_2035_milestone_implied_gw,2035,1.0842,3.614,3.6818,GW,Calc,Orbital_DCs,"ODC installed, year-end",NOT LIKE-FOR-LIKE: v11 ODC installed YE2035 (bear 1.08 / base 3.61 / bull 3.68).
+Orbital data centres (Starmind),mw_per_starship_flight,2028,10.0,25.0,25.0,MW/flight,Analyst,Orbital_DCs,ODC compute per Starship flight,Maguire 10 -> 25 MW; bear = RJ 10 MW.
+Orbital data centres (Starmind),ark_chip_life_years,2026,5.0,5.0,5.0,years,Dialectic assumption,Colossus_DC- UPDATED,IT refresh life,v11 IT refresh life 5 yrs (terrestrial); orbital fleet one-fifth replaced per year.
+Starshield/government,nss_launches_ytd,2026,10,13,16,launches/missions,Analyst,Starshield-UPDATED,Substantiation: bear 10 / base 13 / bull 16 missions,Starshield tab revenue build: NRO/USSF missions per year (AIAA). Definition may differ from NSS flights.
+Capex/financing,capex_total,Q4-26,37.5,37.5,37.5,$B,Company guide,DCF,Total capex override (Q4-26 guide),Q4-26 guide override $37.5B.
+Capex/financing,capex_total,2027,225.43,275.42,327.4,$B,Calc,DCF,Total capex,Includes $50B/yr cellular/M&A provision.
+Capex/financing,net_cash,Q3-26,51.02,51.02,51.02,$B,Filed,DCF,Cash 89.86 less debt & finance leases 38.84,v11 uses carrying debt.
+Capex/financing,existing_debt_weighted_coupon,Q3-26,0.0586,0.0586,0.0586,%,Filed,Assumptions,Interest rate on existing debt & leases,
+Capex/financing,saturn_class_a3_yield,Nov-26,0.08,0.08,0.08,%,Warehouse,Assumptions,Interest rate on new debt funding the capex gap,8.0% = midpoint of 7.75-8.3% (Semafor).
+Capex/financing,apollo_lease_commitment,Oct-26,40.0,40.0,40.0,$B,Filed,Assumptions,Apollo GPU finance lease,
+Capex/financing,saturn_package_headline,Nov-26,40.0,40.0,40.0,$B,Filed,Assumptions,Apollo GPU finance lease,
+Capex/financing,revenue_guidance,Q1-27,34.0,36.0,37.6,$B,Calc,DCF,Total revenue Q1-27 (v11 changelog),Guide $33-37B; bull slightly above.
+Capex/financing,revenue_guidance,Q4-26,18.7266,20.8904,22.171,$B,Calc,DCF,Total revenue (2026 column = Q4-26),
+Share count,trump_accounts_new_shares,Dec-26,0,0,0,M,Filed,Assumptions,Fully diluted shares (base),"v11 13,811M excludes any Trump Accounts issuance."
+Share count,cursor_s8_plan_shares,2026,71.05,71.05,71.05,M,Filed,Assumptions,Fully diluted shares (base),"13,740 + 71.05 = 13,811M."
+Share count,spcx_close,*,134.72,134.72,134.72,$/share,MARKET,Assumptions,SPCX market reference (close Fri 30 Oct 2026),Market ref used for upside only; not a valuation input.
+Cursor/Grok (SI products),paid_subscribers_total,Q1-26,5.5,6.3,8.0,M,Dialectic assumption,xAI_Software UPDATED,Substantiation: Grok 6.3M x $26/mo base,"Bear 5.5M x $24, base 6.3M x $26, bull 8M x $30. v11 counts all 6.3M (incl. X Premium) as Grok subs."
+Cursor/Grok (SI products),cursor_annualized_revenue,2026,3.0,4.0,4.5,$B,Dialectic assumption,xAI_Software UPDATED,Cursor 2026 ARR ($M),"Bear 3,000 / base 4,000 / bull 4,500 ($M). Colossus tab separately uses ~$4.7B run-rate."
+Cursor/Grok (SI products),cursor_paid_users,Jun-26,,0.36,,M,Dialectic assumption,xAI_Software UPDATED,Substantiation (base),"NOT LIKE-FOR-LIKE: ""360K paying subs - usage/enterprise-heavy, ARR-driven"". Definition unclear vs >1M paid users."
+Cursor/Grok (SI products),compute_allocated_gw,Q3-26,1.1,1.035,1.08,GW,Calc,Colossus_DC- UPDATED,GW used by xAI (average) Q4-26,"NOT LIKE-FOR-LIKE: Derived: avg GW x (1 - external share). Q4-26, not Q3."
+Cursor/Grok (SI products),grok_revenue_2026,2026,1500.0,2000.0,2500.0,$M,Dialectic assumption,xAI_Software UPDATED,Grok 2026 revenue ($M),Base 6.3M x $26/mo. No standalone Grok revenue disclosed; no tracked input.
+x.com,advertising_revenue_ytd,2026,1200.0,1500.0,1800.0,$M,Dialectic assumption,X Platform,Advertising 2026 revenue ($M),NOT LIKE-FOR-LIKE: Full-year figure vs 9M YTD actual.
+x.com,advertising_revenue_fy_est,2026,1200.0,1500.0,1800.0,$M,Dialectic assumption,X Platform,Advertising 2026 revenue ($M),"Bear 1,200 / base 1,500 / bull 1,800. Tab text still says ~$2.26B (stale); the driver cell is $1.5B."
+x.com,subscription_revenue_2026,2026,150.0,200.0,1000.0,$M,Dialectic assumption,X Platform,Subscriptions 2026 revenue ($M),No tracked input (subscription revenue not split by SpaceX).
+X Money,xmoney_revenue,2026,0,0,0,$M,n/a,X Platform,(none),"v11 has NO X Money revenue line; the tab is titled XPlatform: X.com + XMoney but models ads, subscriptions, data licensing only."

@@ -1,0 +1,183 @@
+business_unit,metric,unit,definition
+Starlink,satellites_in_orbit_total,sats,"All Starlink satellites that reached orbit and have not re-entered, working or not (McDowell GCAT). Excludes Starshield."
+Starlink,satellites_working_total,sats,In-orbit satellites minus those screened/failed (McDowell). Not a service-availability test.
+Starlink,satellites_in_operational_shells,sats,Satellites at final operational shell altitude (McDowell column O).
+Starlink,satellites_launched_cumulative,sats,Cumulative Starlink satellites launched incl. failures.
+Starlink,satellites_in_orbit_gen1,sats,In-orbit Gen1 (V1.0/V1.5) satellites.
+Starlink,satellites_in_orbit_v2_mini,sats,"In-orbit Gen2 satellites (V2 Mini, incl. Optimized and DTC variants)."
+Starlink,satellites_in_orbit_dtc,sats,In-orbit direct-to-cell V2 Mini satellites (McDowell DTC shells).
+Starlink,satellites_launched_dtc,sats,Cumulative DTC V2 Mini satellites launched.
+Starlink,satellites_in_orbit_v3,sats,In-orbit V3 satellites (Starship-launched).
+Starlink,v3_satellites_per_starship_flight,sats/flight,V3 Starlink satellites deployed per Starship Starlink flight.
+Starlink,starship_downlink_vs_falcon9,x,Downlink capacity added per Starship V3 launch relative to one Falcon 9 V2 Mini launch.
+Starlink,starlink_launches_month,launches,Launches whose mission name is Starlink in the calendar month (UTC). Rideshares excluded.
+Starlink,falcon9_starlink_launches_ytd,launches,Falcon 9 Starlink launches year to date.
+Starlink,starship_starlink_launches_ytd,launches,"Starship flights that deployed Starlink V3 satellites, year to date."
+Starlink,consumer_subscribers,M,"Starlink consumer subscribers at period end (10-Q: unique service lines on Starlink.com accounts; personal incl. roam, plus business plans; excludes managed enterprise, aviation, maritime, government)."
+Starlink,consumer_net_adds,M,Net additions to consumer subscribers in the quarter.
+Starlink,enterprise_subscribers,M,Managed enterprise/aviation/maritime/government subscriber count. NOT DISCLOSED as a number.
+Starlink,consumer_arpu,$/month,Starlink consumer monthly ARPU as reported.
+Starlink,consumer_revenue,$M,Consumer Starlink revenue for the quarter.
+Starlink,enterprise_gov_revenue,$M,Enterprise and government revenue within Connectivity (not split by sub-line).
+Starlink,connectivity_adj_ebitda_margin,%,Connectivity segment adjusted EBITDA / revenue.
+Starlink,countries_markets_served,#,Markets with Starlink service as reported by SpaceX.
+Starlink,aircraft_equipped,aircraft,Aircraft equipped with Starlink (company).
+Starlink,aircraft_contracted,aircraft,Aircraft under Starlink contract (company webcast).
+Starlink,dtc_monthly_users,M,Monthly active users of Starlink Mobile / direct-to-cell via MNO partners (company webcast).
+Starlink,dtc_mno_partners,#,Mobile network operator partners for Starlink Mobile.
+Starlink,dtc_authorized_satellites_gen2,sats,Satellites authorised for the Gen2 direct-to-cell constellation.
+Starlink,starlink_mobile_direct_service_start,date,Expected start of SpaceX-branded Starlink Mobile service in the US.
+Starlink,spectrum_echostar_total,$B,Headline value of spectrum purchased from EchoStar.
+Starlink,terrestrial_cell_sites_planned,sites,Terrestrial Starlink Mobile cell sites planned or contracted (number NOT DISCLOSED).
+Starlink,bead_subsidy_forgone,$M,Federal broadband subsidy SpaceX gave up to keep awarded locations.
+Starlink,app_downloads,M,Starlink app downloads in month (third-party proxy).
+Starlink,terminal_production,kits,Starlink kit/terminal production volume (NOT DISCLOSED).
+Starlink,aviation_share_of_aircraft,%,Share of commercial aircraft with Starlink installed or contracted (analyst/airline sources).
+Starlink,consumer_arpu_app_basis,$/month,App-tracked consumer ARPU from a third-party panel (different basis from reported ARPU).
+Starlink,spectrum_echostar_cash_2027,$B,Maximum cash payable to EchoStar in 2027 under the spectrum deal (reported).
+Starlink,spectrum_grain_800mhz_price,$B,Reported cash price for Grain 800MHz-band spectrum (unconfirmed by the parties).
+Starlink,spectrum_tristar_aws3_mhz,MHz,Spectrum acquired from Tristar (AWS-3 unpaired) approved by the FCC.
+Launch,customer_launches,launches,"Launches flown for external customers (company definition, quarterly)."
+Launch,internal_launches,launches,"Launches for SpaceX own use (mainly Starlink, Starship tests)."
+Launch,total_launches,launches,"Customer + internal launches (company, quarterly)."
+Launch,mass_to_orbit,tonnes,Total payload mass launched to orbit (company).
+Launch,customer_payload_mass,tonnes,Customer payload mass to orbit.
+Launch,internal_payload_mass,tonnes,Internal (mostly Starlink) payload mass to orbit.
+Launch,launch_services_revenue,$M,Launch services revenue (excl. launch & development).
+Launch,customer_launches_ytd,launches,Customer launches year to date (company).
+Launch,customer_launches_fy_est,launches,Dialectic run-rate estimate of FY26 customer launches (YTD + Q3 pace).
+Launch,spacex_orbital_launches_ytd,launches,"SpaceX orbital launch attempts year to date (Launch Library 2, UTC)."
+Launch,falcon9_launches_ytd,launches,Falcon 9 launches year to date.
+Launch,spacex_orbital_launches_month,launches,SpaceX orbital launches in the calendar month (UTC).
+Launch,booster_landings_ytd,landings,Successful stage landings/catches year to date.
+Launch,falcon9_booster_max_flights,flights,Highest number of flights on a single Falcon 9 booster.
+Launch,falcon9_avg_mass_per_launch,tonnes,Mass to orbit per launch (all launches).
+Launch,starship_launches_ytd,launches,Starship launches (orbital + suborbital) in the year.
+Launch,starship_next_flight,date,Next scheduled Starship flight (date or NET).
+Launch,starship_production_rate,vehicles/month,Starship ship/booster production cadence (SpaceX claim; no audited number).
+Launch,starship_cadence_target,text,Management Starship cadence guidance.
+Launch,starbase_tx_launch_capacity_permitted,launches/yr,Annual Starship launch capacity currently permitted at the site.
+Launch,lc39a_launch_capacity_permitted,launches/yr,Annual Starship capacity permitted at KSC LC-39A.
+Launch,slc37_launch_capacity_permitted,launches/yr,Annual Starship capacity under DAF ROD at CCSFS SLC-37.
+Launch,starbase_la_first_launch,year,"Target year for first launch from Starbase, Louisiana."
+Launch,falcon9_commercial_sales_cutoff,year,Last year for which SpaceX will sell new commercial Falcon 9 missions.
+Launch,starfall_missions_signed,missions,Commercial Starfall (return capsule) missions contracted.
+Launch,launch_backlog,$B,Contracted backlog (company claim).
+Launch,falcon_heavy_launches_ytd,launches,Falcon Heavy launches in the calendar year to date.
+Launch,starbase_tx_launch_capacity_proposed,launches/yr,Starship launches per year proposed in the Starbase TX environmental review phases (not yet permitted).
+Launch,total_launches_ytd,launches,"All SpaceX orbital launches (Falcon 9, Falcon Heavy, Starship orbital) in the calendar year to date."
+Terrestrial compute (Colossus/Saturn),installed_compute_gw,GW,"Nameplate compute installed (company, GW), terrestrial Colossus I+II."
+Terrestrial compute (Colossus/Saturn),gw_added_in_year,GW,Compute capacity added in the year (GW).
+Terrestrial compute (Colossus/Saturn),gw_added_per_month,GW/month,Current monthly compute build rate (management statement).
+Terrestrial compute (Colossus/Saturn),avg_installed_compute_gw,GW,Average installed compute during the year (GW).
+Terrestrial compute (Colossus/Saturn),site_capacity_mw,MW,Site power/IT capacity by campus (MW).
+Terrestrial compute (Colossus/Saturn),rental_price_per_gpu_hour,$/GPU-hr,Implied rent per GPU-hour (analyst estimate unless noted).
+Terrestrial compute (Colossus/Saturn),external_rent_per_gw_yr,$B/GW-yr,Annual external rent per GW of leased compute ($B per GW-year).
+Terrestrial compute (Colossus/Saturn),revenue_per_avg_gw_yr,$B/GW-yr,SI segment revenue annualised per average installed GW.
+Terrestrial compute (Colossus/Saturn),external_contracted_run_rate,$B/yr,Contracted external compute revenue run-rate at full ramp ($B/yr).
+Terrestrial compute (Colossus/Saturn),customer_monthly_revenue,$B/month,Monthly contracted revenue by customer ($B per month).
+Terrestrial compute (Colossus/Saturn),customer_concentration_top,%,Largest customer share of consolidated revenue.
+Terrestrial compute (Colossus/Saturn),contract_terms,text,Customer contract tenor and exit rights.
+Terrestrial compute (Colossus/Saturn),customer_renewal_risk,text,Reported renewal/non-renewal signals for key customers (text).
+Terrestrial compute (Colossus/Saturn),external_rented_share,%,Share of installed compute rented to external customers.
+Terrestrial compute (Colossus/Saturn),gpus_colossus2_live,GPUs,GPUs live at Colossus 2 (by type in notes).
+Terrestrial compute (Colossus/Saturn),gpus_colossus2_target,GPUs,GPU target at Colossus 2.
+Terrestrial compute (Colossus/Saturn),rack_design,text,Compute rack design facts.
+Terrestrial compute (Colossus/Saturn),capex_per_gw_blended,$B/GW,Capital cost per GW of compute built ($B per GW).
+Terrestrial compute (Colossus/Saturn),capex_per_gw_added_q3,$B/GW,SI capex divided by GW added in the period (leads capacity; use with care).
+Terrestrial compute (Colossus/Saturn),gas_power_legal_risk,text,Power-permitting status for compute sites (text).
+Terrestrial compute (Colossus/Saturn),power_contracts,MW,Contracted power supply (MW) by site. NOT AVAILABLE.
+Terrestrial compute (Colossus/Saturn),anthropic_additional_gw_plan,GW,"Additional GW reported as plausible for Anthropic from SpaceX (Musk statement, unconfirmed)."
+Terrestrial compute (Colossus/Saturn),build_time_per_gw,months,Time to build one GW of compute (management claim vs ARK-derived pace).
+Terrestrial compute (Colossus/Saturn),gpu_adds_per_month,GPUs/month,GPUs being brought online per month.
+Terrestrial compute (Colossus/Saturn),gpus_anthropic_cluster,GPUs,GPU count in the cluster leased to Anthropic (Colossus I+).
+Terrestrial compute (Colossus/Saturn),site_capex_plan,$B,Announced capex for a named site.
+Orbital data centres (Starmind),fcc_authorized_satellites,sats,Satellites authorised by the FCC for the Starmind constellation.
+Orbital data centres (Starmind),fcc_milestone_deployment_start,date,FCC milestone: deployment start and cumulative satellite milestones.
+Orbital data centres (Starmind),fcc_milestone_cumulative_sats,sats,FCC cumulative satellite milestone.
+Orbital data centres (Starmind),sat_power_peak_kw,kW/sat,Per-satellite compute payload power (kW).
+Orbital data centres (Starmind),fcc_2035_milestone_implied_gw,GW,"Illustrative power implied by FCC milestone if all satellites matched AI1 spec (licence ceiling, not a deployment forecast)."
+Orbital data centres (Starmind),first_starmind_launch,text,Management timeline for first Starmind satellites.
+Orbital data centres (Starmind),odc_gw_scale_year,year,Year management expects GW-scale orbital compute.
+Orbital data centres (Starmind),gigasat_factory,text,Manufacturing capacity and timeline for orbital compute satellites.
+Orbital data centres (Starmind),solar_cell_line_value,EUR M,Supply-chain contracts for orbital compute (value).
+Orbital data centres (Starmind),mw_per_starship_flight,MW/flight,Orbital compute deployed per Starship flight (MW). No company disclosure.
+Orbital data centres (Starmind),ark_levelized_cost_orbital,$B/usable IT GW-yr,"ARK levelized cost per usable IT GW-year, by chip acquisition year: orbital, SpaceX terrestrial, industry terrestrial."
+Orbital data centres (Starmind),ark_chip_life_years,years,ARK chip useful life assumption (years).
+Orbital data centres (Starmind),competitor_odc_milestone,text,Competitor orbital-compute milestones.
+Orbital data centres (Starmind),mesh_optical_acquisition,text,Supply-chain M&A for orbital compute.
+Orbital data centres (Starmind),ark_levelized_cost_industry_terrestrial,$B/usable IT GW-yr,"ARK curve: industry-average terrestrial levelised cost per usable IT GW-year (chart-read, approximate)."
+Orbital data centres (Starmind),ark_levelized_cost_spacex_terrestrial,$B/usable IT GW-yr,"ARK curve: SpaceX terrestrial levelised cost per usable IT GW-year (chart-read, approximate)."
+Orbital data centres (Starmind),sat_power_avg_kw,kW/sat,Average compute payload power per orbital data-centre satellite (AI1 spec).
+Starshield/government,gov_share_of_revenue,%,Government share of SpaceX revenue (management statement).
+Starshield/government,enterprise_gov_revenue,$M,Connectivity enterprise & government revenue (Starshield not separated).
+Starshield/government,starshield_revenue,$M,Starshield revenue (NOT DISCLOSED).
+Starshield/government,sdn_backbone_award,$B,Awarded value of Starshield/government contracts (USD B).
+Starshield/government,nssl_missions_signed_q3,missions,National security launch missions signed.
+Starshield/government,nss_launches_ytd,launches,National-security launches year to date.
+Starshield/government,afrl_rocket_cargo_contract,$M,Value of the AFRL Rocket Cargo contract.
+Starshield/government,golden_dome_scale,$B,Programme-level Golden Dome spending cited per decade (SpaceX share unknown).
+Starshield/government,nasa_clps2_ceiling,$B,NASA CLPS-2 combined contract ceiling across eight firms incl. SpaceX.
+Starshield/government,nssl_phase3_lane2_award,$B,NSSL Phase 3 Lane 2 award value to SpaceX (ceiling) and order-year values.
+Starshield/government,sda_laser_study_award,$M,Value of the SDA laser-link integration study award.
+Capex/financing,capex_total,$B,Total capital expenditure in the quarter ($B).
+Capex/financing,capex_si,$B,SI segment capex in the quarter.
+Capex/financing,capex_space,$B,Space segment capex in the quarter.
+Capex/financing,capex_connectivity,$B,Connectivity segment capex in the quarter.
+Capex/financing,capex_plan_2026_30,$B,Cumulative consolidated capex plan 2026-2030 (model).
+Capex/financing,cellular_ma_provision,$B,Provision for cellular build and spectrum/M&A within the capex plan.
+Capex/financing,cash_and_securities,$B,"Cash, equivalents and marketable securities."
+Capex/financing,total_debt_principal,$B,Debt principal outstanding (ex finance leases).
+Capex/financing,net_cash,$B,Cash and securities less debt incl. finance leases (principal).
+Capex/financing,existing_debt_weighted_coupon,%,Weighted coupon on existing notes.
+Capex/financing,interest_expense,$M,Interest expense in the quarter.
+Capex/financing,saturn_class_a3_yield,%,Pricing of the Saturn Funding Trust bonds (Apollo-managed SPV).
+Capex/financing,cds_5y,bp,SpaceX 5-year CDS spread (bp).
+Capex/financing,credit_rating_fitch,text,Credit ratings.
+Capex/financing,revenue_total,$B,Consolidated revenue in the quarter.
+Capex/financing,revenue_guidance,$B,Management revenue guidance or targets.
+Capex/financing,arr_target,$B,Annualised run-rate revenue targets (December-month annualised).
+Capex/financing,self_funding,text,Management comments on how the build is funded.
+Capex/financing,apollo_lease_commitment,$B,Size of the binding master finance-lease commitment with the Apollo-managed lessor (8-K).
+Capex/financing,saturn_bonds_priced,$B,Face amount of the three-part Saturn Funding Trust secured notes as priced (IFR).
+Capex/financing,saturn_package_headline,$B,Headline size of the Apollo/Goldman Saturn package including senior and subordinated pieces (press; differs by outlet).
+Share count,shares_outstanding_basic,M,Basic shares outstanding (all classes) per company filings.
+Share count,fully_diluted_shares,M,Fully diluted share count used by Dialectic.
+Share count,cursor_s8_plan_shares,M,Shares issuable under assumed Cursor equity plans.
+Share count,trump_accounts_new_shares,M,New shares to be issued for the Trump Accounts gift (M).
+Share count,musk_gift_shares,M,Existing shares gifted by insiders (no dilution).
+Share count,lockup_release,M,Lock-up expiries (million shares).
+Share count,free_float_share,%,Free float as share of shares outstanding.
+Share count,short_interest,M,Short interest (million shares).
+Share count,strategic_holdings,M,13F holdings of strategic holders (Alphabet; Nvidia in notes).
+Share count,spcx_close,$/share,SPCX official close.
+Cursor/Grok (SI products),grok_mau,M,Monthly users who interacted with Grok AI features (company definition: at least once in the 30 days to measurement).
+Cursor/Grok (SI products),paid_subscribers_total,M,Active paid subscribers across X Premium and SuperGrok tiers (company).
+Cursor/Grok (SI products),supergrok_subscribers,M,Active SuperGrok-family paid subscribers.
+Cursor/Grok (SI products),grok_bot_paid_weekly_users,M,"Paid weekly users of the Grok Bot agent (management, undefined metric)."
+Cursor/Grok (SI products),enterprise_1m_customers_growth,%,Growth in Grok enterprise customers above $1M run-rate (count NOT DISCLOSED).
+Cursor/Grok (SI products),cursor_revenue_in_quarter,$M,Cursor revenue contribution in the quarter.
+Cursor/Grok (SI products),cursor_annualized_revenue,$B,Cursor annualised revenue / ARR ($B).
+Cursor/Grok (SI products),cursor_paid_users,M,Cursor paid users/seats (definition unclear; NOT DISCLOSED by SpaceX).
+Cursor/Grok (SI products),model_release,date,"Grok model or product releases (name in value, date in as_of)."
+Cursor/Grok (SI products),api_tokens_per_day,B tokens/day,Grok API tokens served per day (OpenRouter proxy; company total not disclosed).
+Cursor/Grok (SI products),compute_allocated_gw,GW,"Compute used internally (Grok, Cursor, X) in GW; no product split disclosed."
+Cursor/Grok (SI products),serving_cost_signal,text,Qualitative serving-cost/limit statements.
+Cursor/Grok (SI products),agent_pull_requests_per_month,PRs,Self-reported productivity facts for Grok Bot.
+x.com,mau_x_and_grok_combined,M,Monthly active users across X and Grok combined (company definition; X-only NOT DISCLOSED).
+x.com,posts_per_day,M,Posts per day on X.
+x.com,dau,M,Daily active users (NOT DISCLOSED).
+x.com,time_spent_per_user,minutes/day,Average time spent per user on X (NOT DISCLOSED).
+x.com,advertising_revenue,$M,X advertising revenue within SI segment (quarterly).
+x.com,advertising_revenue_ytd,$M,X advertising revenue year to date.
+x.com,advertising_revenue_fy_est,$M,Dialectic range for FY26 X advertising revenue (YTD + Q4 scenarios).
+x.com,premium_subscribers,M,Paid subscribers on X Premium tiers.
+x.com,subscription_revenue_growth_2025,$M,Increase in X subscription revenue (S-1).
+x.com,subscription_bundle,text,Subscription structure changes.
+x.com,data_licensing_revenue,$M,X data licensing revenue (NOT DISCLOSED).
+X Money,launch_milestone,date,"X Money launch milestones (event in value, date in as_of)."
+X Money,licensed_states,states,US states (plus DC) where X Payments LLC is licensed.
+X Money,apy,%,Headline deposit yield offered.
+X Money,card_cashback,%,Card cashback rate.
+X Money,eligible_base_premium_subscribers,M,Size of the initially eligible user base (proxy).
+X Money,users,M,"X Money users (NOT DISCLOSED); also card holders, deposits, payment volume."
